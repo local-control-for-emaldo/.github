@@ -1,6 +1,6 @@
 # Local Control for Emaldo
 
-<img src="profile/logo.png" width="120" align="right" alt="Organization logo: a house with a lightning bolt">
+<img src="https://raw.githubusercontent.com/local-control-for-emaldo/.github/main/profile/logo.png" width="120" align="right" alt="Organization logo: a house with a lightning bolt">
 
 An unofficial, open-source community project that gives owners of Emaldo
 Power Core battery systems **local control** of their hardware: a driver
