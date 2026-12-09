@@ -3,7 +3,7 @@
 <img src="https://raw.githubusercontent.com/local-control-for-emaldo/.github/main/profile/logo.png" width="120" align="right" alt="Organization logo: a house with a lightning bolt">
 
 An unofficial, open-source community project that gives owners of Emaldo
-Power Core battery systems **local control** of their hardware: a driver
+battery systems **local control** of their hardware: a driver
 that replaces the vendor app on the Modbus/CAN/MCU buses, a bridge that
 keeps the vendor app but fronts its cloud, price-aware battery planning,
 EV-charger support, and a web UI that runs entirely on the device.
